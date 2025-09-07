@@ -1,0 +1,5 @@
+{
+  "name": "图片水印大师 Pro",
+  "description": "一个客户端Web应用，用于批量为图片添加文字和图像水印。所有处理都在您的浏览器本地完成，以保护隐私和保证速度。",
+  "requestFramePermissions": []
+}
